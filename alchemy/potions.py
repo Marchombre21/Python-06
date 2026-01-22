@@ -15,7 +15,7 @@ def invisibility_potion():
 
 
 def wisdom_potion():
-    import elements
+    from . import elements
     return f"Wisdom potion brewed with all elements:"\
            f"{elements.create_air()} {elements.create_water()}"\
            f"{elements.create_fire()} {elements.create_earth()}"
