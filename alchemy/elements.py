@@ -1,6 +1,3 @@
-# __all__ = ["create_fire", "create_water"]
-
-
 def create_fire():
     return "Fire element created"
 
