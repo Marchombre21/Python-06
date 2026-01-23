@@ -1,7 +1,19 @@
+# ****************************************************************************#
+#                                                                             #
+#                                                         :::      ::::::::   #
+#    ft_sacred_scroll.py                                :+:      :+:    :+:   #
+#                                                     +:+ +:+         +:+     #
+#    By: bfitte <bfitte@student.42lyon.fr>          +#+  +:+       +#+        #
+#                                                 +#+#+#+#+#+   +#+           #
+#    Created: 2026/01/23 07:42:57 by bfitte            #+#    #+#             #
+#    Updated: 2026/01/23 07:42:57 by bfitte           ###   ########lyon.fr   #
+#                                                                             #
+# ****************************************************************************#
+
 import alchemy
 
 
-class ImportError(Exception):
+class ImportsError(Exception):
     def __init__(self, details: str | None = None) -> None:
         message = details
         super().__init__(message)
@@ -26,14 +38,14 @@ def main():
             print("alchemy.create_air():", end=" ")
             print(alchemy.create_air())
         except AttributeError:
-            print(ImportError("Attribute error - not exposed"))
+            print(ImportsError("Attribute error - not exposed"))
         try:
             print("alchemy.create_earth():", end=" ")
             print(alchemy.create_earth())
         except AttributeError:
-            print(ImportError("Attribute error - not exposed"))
+            print(ImportsError("Attribute error - not exposed"))
     except AttributeError:
-        print(ImportError("Attribute error - not exposed"))
+        print(ImportsError("Attribute error - not exposed"))
     print("\nPackage metadata:")
     print(f"Version: {alchemy.__version__}")
     print(f"Author: {alchemy.__author__}")
